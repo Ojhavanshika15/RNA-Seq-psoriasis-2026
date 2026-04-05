@@ -1,2 +1,2 @@
-this is the rna seq version 2 of my software
+this is the rna seq version 2 of my software in git hub
 
